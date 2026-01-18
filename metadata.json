@@ -1,0 +1,8 @@
+{
+  "name": "Al-Bayan",
+  "description": "Plateforme islamique d'excellence : Horaires de prière, Adkar, Coran et Qibla.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
